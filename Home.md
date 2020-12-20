@@ -3,9 +3,9 @@ This project has two parts.
 The first part that present a directed weighted graph is located in src->api folders. 
 The second part that present a pokemon game is located in src->gameClient folders. 
 
-## **Part one:**
+# **Part one:**
 
-### **Node_Data_DS**
+## **Node_Data_DS**
 This is a node class.
 this class purpose is to define a node in a graph and implement different function.
 each node has key ,weight, info ,tag, and location.
@@ -16,7 +16,7 @@ This class contains an inner class called geoLocation.
 GeoLocation class has 3 points: x, y, z that present the location on 3D.
 We can see in this class function of equals, toString and distance function that return distance between two objects.
 
-### **WGraph_DS**
+## **WGraph_DS**
 this class purpose is to present directed weighted graph that contains several nodes with edges between them.
 In this class we used 2 hashMaps, one for all the nodes in the graph, and other to the neighbors and the weight.
 We can see that the class contains following functions:
@@ -32,7 +32,7 @@ Each edge is one-way edge.
 each edge has src, dest, weight, Info, tag.
  The functions of this class are getSrc, getDest, getWeight, getInfo, setInfo, getTag, setTag, equals and toString.
 
-### ** WGraph_Algo** 
+## **WGraph_Algo** 
 This class purpose is to implement a number of algorithms on a graph.
  I want to give a brief explanation of each algorithm ability:
 isConnected -Check if the graph is linkable (This function uses the BFS algorithm), shortestPathDist -counts the length of shortest path between two given nodes (this function uses Dijkstra algorithm), shortestPath- return a list of nodes that represents the shortest path between two given nodes (this function uses Dijkstra algorithm), graph deep copying, saving a graph to a file, restoring the graph from the file (load).
