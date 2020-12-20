@@ -90,7 +90,7 @@ Plus, different agents will not go to the same edge if it has some pokemons on i
 nextNode function is calculating the shortest way between the pokemons. 
 
 
-## **Arena class: **
+## **Arena class:**
 This class is the play ground of the game. 
 the fields of this class are:
  __gg= directed_weightet_graph,_agents,_pokemons, _info, MIN, MAX. 
