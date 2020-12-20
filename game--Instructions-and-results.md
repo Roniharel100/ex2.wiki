@@ -26,4 +26,4 @@
 
 ![game](https://github.com/Roniharel100/ex2/blob/master/wiki_images/game.jpg)
 
-## ** game results:**
+## **game results:**
