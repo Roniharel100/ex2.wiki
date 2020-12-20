@@ -1,4 +1,4 @@
-## first, you need to locate the JAR file, the data folder and the resources folder togather(Similar to the image below).
+### **first, you need to locate the JAR file, the data folder and the resources folder togather(Similar to the image below).**
 
 ![jar](https://github.com/Roniharel100/ex2/blob/master/wiki_images/jar.jpg)
 
