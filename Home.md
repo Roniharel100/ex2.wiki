@@ -1,4 +1,4 @@
-**Introduction:**
+# **Introduction:**
 This project has two parts.
 The first part that present a directed weighted graph is located in src->api folders. 
 The second part that present a pokemon game is located in src->gameClient folders. 
