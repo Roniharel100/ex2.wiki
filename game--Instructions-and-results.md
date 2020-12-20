@@ -10,18 +10,20 @@
 
 ![cmd](https://github.com/Roniharel100/ex2/blob/master/wiki_images/cmd.jpg)
 
-** 2.open the cmd and write java -jar Ex2.jar (Similar to the image below).**
+**2.open the cmd and write java -jar Ex2.jar (Similar to the image below).**
 **then login window will open, and you need to enter your ID and the level. finally press start. the game window will open and start running.**
 
 ![cmd2](https://github.com/Roniharel100/ex2/blob/master/wiki_images/cmd2.jpg)
 
-** 3. do a double-click on the JAR file.**
+**3. do a double-click on the JAR file.**
 **then login window will open, and you need to enter your ID and the level. finally press start. the game window will open and start running.**
 
 ## **login window:**
 
 ![login](https://github.com/Roniharel100/ex2/blob/master/wiki_images/login.jpg)
 
-# **game winow:**
+## **game window:**
 
 ![game](https://github.com/Roniharel100/ex2/blob/master/wiki_images/game.jpg)
+
+## ** game results:**
