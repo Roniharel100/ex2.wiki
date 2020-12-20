@@ -3,10 +3,10 @@ This project has two parts.
 The first part that present a directed weighted graph is located in src->api folders. 
 The second part that present a pokemon game is located in src->gameClient folders. 
 
-Part one:
+## **Part one:**
 
-The first class: 
-Node_Data_DS
+**### The first class: **
+**### Node_Data_DS**
 This is a node class.
 this class purpose is to define a node in a graph and implement different function.
 each node has key ,weight, info ,tag, and location.
