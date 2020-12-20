@@ -16,7 +16,7 @@ This class contains an inner class called geoLocation.
 GeoLocation class has 3 points: x, y, z that present the location on 3D.
 We can see in this class function of equals, toString and distance function that return distance between two objects.
 
-### ** WGraph_DS**
+### **WGraph_DS**
 this class purpose is to present directed weighted graph that contains several nodes with edges between them.
 In this class we used 2 hashMaps, one for all the nodes in the graph, and other to the neighbors and the weight.
 We can see that the class contains following functions:
